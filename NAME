@@ -1,0 +1,23 @@
+
+---
+
+### 🔵 **2. README для вебзастосунку з прев’ю і лінками**
+
+```markdown
+# 🌐 WebAppX
+
+A modern web application to manage your tasks and collaborate with teams.
+
+![screenshot](https://user-images.githubusercontent.com/1234567890/screenshot.png)
+
+## 🔗 Demo
+
+[Live Demo](https://webappx-demo.vercel.app)
+
+## 📦 Installation
+
+```bash
+git clone https://github.com/username/webappx.git
+cd webappx
+npm install
+npm run dev
